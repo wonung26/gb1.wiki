@@ -8,6 +8,9 @@ Importance and applications of generative AI[#](#Importance-and-applications-of-
 
 Generative AI has significant importance and applications across various fields. For example, in art and design, generative models can create visually appealing and unique images, music, and other artistic expressions. In entertainment, these models can generate realistic characters and scenes for video games and movies. Generative AI is also valuable in data synthesis, generating synthetic data that mimics real-world data and assisting researchers and scientists.
 
+<img width="443" alt="Screenshot 2023-09-25 at 8 41 05 PM" src="https://github.com/wonung26/gb1/assets/96611958/05cd8f1b-9877-40da-9bf2-79d0592f4dbe">
+
+
 Real-world examples of generative models include deepfake videos, where realistic face swapping is achieved, and AI-generated artwork that is sold at auctions. These applications demonstrate generative AI's transformative impact and potential in various industries and its ability to enhance creativity.
 
 Overview of key concepts and techniques[#](#Overview-of-key-concepts-and-techniques)
